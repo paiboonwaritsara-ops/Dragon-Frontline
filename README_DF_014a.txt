@@ -1,0 +1,1 @@
+Upload both HTML files. Open medieval-014a.html. Start battle, order units toward opponents or enable automatic AI. 3D shows actual attack counter, body motion and ranged projectile markers. No changes to combat rules. Node syntax checked; browser and iPad pending.
