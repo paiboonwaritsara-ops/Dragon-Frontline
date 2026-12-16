@@ -1,0 +1,1 @@
+v0.1.3 Medieval visual conversion. Upload all files alongside previous versions. Open medieval-013.html, start AI battle, select 3D. Roles mapped visually only; modern simulation unchanged. Engine identical to v0.1.2, including its storage namespace. Internet/WebGL2 required. Syntax checked; browser/iPad not tested.
