@@ -1,0 +1,1 @@
+Upload all 3 files to Dragon-Frontline root. Keep index.html and migration-lab.html. Open unit-integration.html, start AI match, switch to 3D. Read-only 3D mirror; legacy controls and combat remain. Internet/WebGL2 required. JS syntax checked; browser/iPad not tested.
