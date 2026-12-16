@@ -1,0 +1,1 @@
+Upload both HTML files alongside old versions. Open medieval-014.html. Experimental combat profiles in main tick only; legacy specialist systems remain. Decorative roads/trees do not affect navigation. Shared legacy save namespace. Node syntax and 4 profile assertions passed; browser/iPad untested.
