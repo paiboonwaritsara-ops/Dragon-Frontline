@@ -1,0 +1,5 @@
+DRAGON FRONTLINE v0.3.3 - Resource Transportation and Storage
+Base: v0.3.2, cumulative two HTML pages. Upload medieval-033.html and df-engine-033.html to the repository root. README optional.
+Kingdom Mode: three automatic starter storage sites per faction where space permits, one autonomous logistics cart per faction, depot capacity 180, cart capacity 60. Civilians choose nearby reachable matching depot or return to original HQ approach point. Depot and cart inventory is not credited to the main ledger until delivery; direct deliveries credit immediately. Save includes logistics. Battle Mode preserved.
+Tests: Node syntax all inline scripts; Chromium AI engine 33/33 with simulated localStorage (2,4,6 factions, resource output, cart capacity, in-transit save/load and exact-once deposit, full depot fallback, pause, Battle Mode). Actual WebGL and iPad not tested. Screenshot is actual Chromium 2D AI engine. Models are placeholders. No construction cost, cart destruction, manual cart control, or military economy integration yet. Start a new match; version-specific storage.
+Next: v0.3.4 village construction and resource costs.
