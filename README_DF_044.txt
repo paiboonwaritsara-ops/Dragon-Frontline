@@ -1,0 +1,3 @@
+DRAGON FRONTLINE v0.4.4
+Building Damage, Repair & Demolition
+Upload medieval-044.html and df-engine-044.html to repository root. Start a new Kingdom Mode session. Open สร้างฐาน > ซ่อม. Repair costs 1 wood + 1 stone per up to 10 HP restored; demolition requires two clicks within 6 seconds, no resource refund. Destroyed storage loses undelivered contents. Ruins are nonblocking and removed on rebuilding. New village buildings only; original structures use existing rules. Tested Chromium 2D engine with prepared resources: 29 core and 8 additional assertions, UI demolition and Battle Mode reset. 3D WebGL/iPad not tested.
