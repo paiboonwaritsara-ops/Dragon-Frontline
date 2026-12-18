@@ -1,0 +1,7 @@
+DRAGON FRONTLINE v0.5.4 - Dynamic Weather & Seasons
+Upload medieval-054.html and df-engine-054.html together to the existing GitHub Pages root. Keep earlier versions. Start a fresh battle for acceptance.
+Weather: auto by city and season (40 game seconds per weather slot, 240 per season), or click the weather badge in the 2D header / 3D zoom toolbar to cycle auto, clear, rain, storm, snow, fog. Existing setup/toolbar weather selectors also support these modes.
+Farm sowing/growth/harvesting multipliers: 1, 1.15, .70, .65, .90 for clear/rain/storm/snow/fog. Extra dragon airborne energy cost per game second: 0, .35, 1.2, .65, .15 respectively. These are prototype balance values, no real weather service.
+Weather saved through existing weather mode, city and elapsed time fields. 3D precipitation capped at 65/140/240 particles, foliage sway updated at 5 Hz. No terrain deformation, snow accumulation, lightning damage or real wind physics. Legacy soldier FPV has only basic weather visuals. Actual Three.js/WebGL rendering on iPad remains unverified: CDN DNS unavailable in test environment.
+Tests: 174 Chromium mechanism assertions, 4 2D viewport checks, 6 JS syntax checks, Kingdom and Battle Mode start, 3D weather renderer logic tested with stubs; no actual WebGL. See chat for details.
+Next: v0.5.5 day/night; v0.5.6-v0.5.12 city dragons, mobilization, rare wild dragons, discovery, bonding and competing AI.
