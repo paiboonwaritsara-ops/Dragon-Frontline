@@ -1,0 +1,8 @@
+DRAGON FRONTLINE v0.4.8 | Medieval Vehicles & War Machines + Road Layer Fix
+Base: v0.4.7 (user accepted with road/roof visual issue)
+Upload medieval-048.html and df-engine-048.html to repository root. Keep older releases.
+Test: https://paiboonwaritsara-ops.github.io/Dragon-Frontline/medieval-048.html?v=0.4.8
+Commit: v0.4.8 - Medieval Vehicles and Road Layer Fix
+Changes: move live built roads and placement ghost to ground pass before structures. Shared model kit for logistics and trade carts, six existing military vehicle roles; wheels, axles, horse, harness, cargo (food/wood/stone/iron/gold), siege engine and ram. 2D and 3D battlefield renderers use the kit; wheel/leg pose depends on observed movement; 3D catapult arm responds to existing siege swing. Distant 3D details hidden, 2D spokes culled at low projected scale. Existing resource, combat, production, pathfinding rules unchanged.
+Tests: six inline scripts syntax checked; Chromium direct HTML start Kingdom and Battle modes; road draw-order instrumentation; 43 vehicle model/motion checks in Chromium; 57 3D contract checks with mock Three.js; smoke test house construction, 35 wood/15 stone, capacity 15. No page errors in Chromium tests. Preview is a gallery from actual 2D renderer with fixture cargo. WebGL and device FPS not tested.
+Limitations: Low Poly; horse is visual only (no independent animal AI); no new production types, parking system, vehicle collision or separate cargo capacity changes; visuals may overlap narrow roads/objects; existing catalog/old soldier FPV sprites unchanged; legacy visual model on replay may use current animation sampling. No iPad/Android testing. Start a new match to test.
