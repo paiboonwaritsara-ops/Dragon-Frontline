@@ -1,0 +1,9 @@
+DRAGON FRONTLINE v0.5.11 | Dragon Bonding, Resource Regrowth & Mining Collision
+Base: v0.5.10a (accepted by player).
+Upload medieval-0511.html and df-engine-0511.html to main. Keep older files.
+Test: https://paiboonwaritsara-ops.github.io/Dragon-Frontline/medieval-0511.html?v=0.5.11
+Commit: v0.5.11 - Dragon Bonding Resource Regrowth and Collision Fix
+
+Kingdom + Lore: find a wild dragon, select a civilian, use move order to approach within 42 simulation units while it is on the ground. In dragon registry select free dragons, observe (+4 trust), or offer 10 meat (+12 trust, Sheepstealer +20). Wait 8-10 game seconds between actions. Once threshold met, attempt bond; success is not guaranteed. Rejection triggers flight and 45-second cooldown. Successful bond reserves dragon under that civilian ID and existing dragon mobilization requirements remain. Actual rider NPC/mount animation planned later; civilian remains a placeholder for individual rider.
+Resource recovery: after no further harvesting for wood 120s / stone 180s / gold and iron 240s, resource restores gradually, full recovery takes approximately another duration from empty if not mined. All factions share the same rules. Resource footprints are included in navigation, workers stand outside node and face it. Cart routing uses the same obstacles. Some older collision issues may need further fixes. No resource or UI claims beyond tested cases.
+QA: seven script blocks passed Node syntax check, 48 controlled Chromium assertions and registry observe button. Tested a civilian mining a stone node without crossing its footprint, four resource types, accept/reject, save/restore, and mobilization with fixtures and mocked facilities. Three.js CDN unavailable in test, WebGL/iPad not verified. Long-duration economy, all maps, physical rider NPC, AI wild bonding remain pending.
