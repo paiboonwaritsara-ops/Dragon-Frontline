@@ -1,10 +1,5 @@
-CANDLE AI v0.1.11 | CAN-12 Probability Calibration & Accuracy Validation
-PATCH จาก v0.1.10: index.html, app.js, calibration.js, README.txt
-อัปโหลดทับใน root ของ GitHub repository; เก็บ engine.js, indicators.js, patterns.js, levels.js, market.js, ml.js, vision.js เดิมไว้
-Commit: feat: CAN-12 Probability Calibration & Accuracy Validation v0.1.11
-Test: https://paiboonwaritsara-ops.github.io/CANDLE-AI/?v=0.1.11
-ใช้เมนูสอบเทียบ แล้วกดเริ่มสอบเทียบและทดสอบ; ปิด auto refresh ระหว่างทดลอง
-โมเดลฝึก 60% สอบเทียบ temperature 20% ทดสอบ 20%; ไม่ใช้ชุดทดสอบเลือก temperature; ไม่ใช้ช่วงผลลัพธ์ข้ามขอบเขต; ข้ามช่วงเวลาขาด; จำกัด 5000 แท่ง
-เกณฑ์ฝึก 60 ตัวอย่างและแต่ละทิศ >=5, สอบเทียบ 20 และแต่ละทิศ >=3, ทดสอบ 20; ช่วง confidence ที่ n<10 มีป้ายเตือน; ECE แบบ top-label 5 bins
-ผลทดสอบย้อนหลังไม่รับประกันอนาคต; ผลสอบเทียบแยกจาก CAN-11 ไม่เปลี่ยนผลหลัก; ไม่ส่งคำสั่งซื้อขาย; ไม่เรียก OpenAI API
-NEWS SERIES ถัดไป v0.1.12 NEWS-01–03 หน้าข่าวรายวัน แหล่งข่าวฟรี คัดตามสินทรัพย์ (ทองคำก่อน, NVIDIA ข่าวแยก); ยังไม่ได้พัฒนาในรุ่นนี้
+CANDLE AI v0.2.2 BETA | Walk-Forward Validation
+Apply on v0.2.1f. Stop auto-learning; export complete backup and separate archive backup. Unzip and upload index.html, experience-train.js, experience-fit-worker.js, beta-center.js to the existing repo root (README optional). Do not clear browser data. Keep all other files from previous patches.
+- Find Walk-Forward in ทดลองเรียนรู้จากประสบการณ์จริง. Choose active or extended source and group; refresh snapshot before testing. Fixed regularization lambda=.025, expanding past-only training sets, at most 8 disjoint test blocks. Training labels and target timestamps must be strictly earlier than the first saved prediction time in the fold. Exclude overlapping prediction horizons globally; skip undersized folds and short tails. At least 2 valid folds, each with >=60 train and >=20 test and >=5 examples per training class. The required number of raw rows can be substantially larger than 100.
+- Metrics aggregated by sample count: accuracy, multiclass Brier, log loss, counts; compare with recorded predictions and past class-frequency baseline. Show per-fold train/test counts, discarded late labels, latest training label, cutoff and test dates. Worker progress, cancellation, JSON report export. No auto-promotion or storage changes. No new paid API. Report is transient; export before leaving. Extended snapshot is fixed until refreshed.
+- Tests: 18 Node assertions on synthetic data in the actual experience schema, actual model fitting (180 synthetic examples, 4 folds/80 evaluated), 3 worker VM protocol assertions, HTML ID check, JS syntax checks. Browser local navigation blocked by administrator; native Worker, IndexedDB, full UI, iPad, deployed GitHub and live gold not verified. No evidence of real market accuracy.
