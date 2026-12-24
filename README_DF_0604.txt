@@ -1,0 +1,7 @@
+DRAGON FRONTLINE v0.6.04 | EXP-04 Field Bug Evidence
+Base: v0.6.03 (user accepted). Upload both HTML files to same GitHub directory.
+Normal: medieval-0604.html?v=0.6.04
+Explore: medieval-0604.html?v=0.6.04&explore=1
+In TPS/FPV explore mode, open More -> EXP-04 -> Capture image + coordinates. The next successful 3D frame is copied synchronously into a separate canvas; the PNG has a metadata footer (world map units, heading, location, actor, renderer statistics, UTC timestamp). It excludes DOM HUD. The corresponding JSON contains the same capture ID, metadata and a user note (500 chars). Enable EXP-02 and wait for measured FPS if FPS is required; otherwise JSON uses null. Save PNG and JSON separately before closing the preview. No cloud upload, no persistent writes, no hidden dragon/cave location data. The world does not pause while the preview is open. Maximum scene dimension 1600px; Safari may open a download preview rather than saving directly.
+Tests: 12 inline JavaScript syntax checks; 13 Chromium fixture checks (Canvas2D image pixel content, next-frame position, JSON/PNG downloads, cleanup, map change, exit and normal mode guards, FPV, 3 viewport sizes). Engine byte-for-byte unchanged except version. WebGL context creation failed in Chromium here, so actual Three.js screenshot, Safari/iPad downloads and full scene integration remain unverified.
+Commit: v0.6.04 Add exploration-only screenshot and coordinate bug evidence
